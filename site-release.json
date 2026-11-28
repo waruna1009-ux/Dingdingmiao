@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "canonical_origin": "https://dingdingmiao-seafood.waruna1009.chatgpt.site",
-  "content_sha256": "a7322a6a83fbd551f17489115937da8f3002312e54a9dc0f20e4ac4af98444eb",
+  "content_sha256": "8ad9ea95c7cfb64861256726e3963cee082814ae37979c03bc693885dd0a1389",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "CNAME": "5a46ab800c257ed5c1f43a73460c8c4e613412c9a317ee2061777de4dd12a881",
@@ -54,13 +54,13 @@
     "frozen-squid-supplier-china.html": "3d3da59f54309074fa24fa18283fc0f989895d929d9144d2f2aa7d1361a56273",
     "google9c62bfeefd95216e.html": "0e372155c415260d43e26c4ac556c0df60d90c587e078eb3d6d19dcf5caa02f9",
     "humans.txt": "22a550388a5eced0affa84527af7e524ca044b1853ec433a96a0e47d1ef8d0e2",
-    "index.html": "7be30df2ebb82c932e1922fb3809b0a23bb07b1155fdd8c21bc7c042bb6b2135",
+    "index.html": "1abdfaf6cf99027e2bfc7cadcd6833826ddee10d7b35bc8f7d80c0a1a42d928c",
     "japanese-sea-scallop-meat.html": "2ca4fa1ee6329bab1ea36c5c91efaa2f2b7c51254dccdeb1655a28df4069b277",
     "llms.txt": "d086cfecd07ea15453d5623628edbaf29938231a5820133bd0d7649e62a2d692",
     "products.html": "a289b57d140e944a31c8bf54cb57d8280d3dddc6da1926c45671cbca53f19a8c",
     "robots.txt": "87d89eb79eff8bf48a7046fb5667407a1638f2ef529d39064400b783847a230a",
     "seafood-buying-faq.html": "a5985b7ea1ee31daa74ee4d5d36e87794a0b530ed8cbab6c3d6da942335d099d",
     "seafood-sourcing-agent-china.html": "b8b94517c5e6ea75a9556e8089b0ed2819d68ba6406818c60430581499ab75be",
-    "sitemap.xml": "da2eb10c9fe04eedee4b34949fc7fce53c88c3fcd2554007b11eee9d1c0b25f4"
+    "sitemap.xml": "c41395d092c332acc9eb9f530ce939f34307961b66c0174ec4ac86237bb2f032"
   }
 }
