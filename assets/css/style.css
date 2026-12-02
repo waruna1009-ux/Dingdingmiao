@@ -402,6 +402,8 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline:3px solid
 .editorial-note { padding:28px 0; border-top:1px solid var(--line); }
 .editorial-note p { margin-top:12px; max-width:850px; }
 @media(max-width:640px) {
+  /* Leave room for the wrapped sticky navigation when following an anchor. */
+  .guide-section, .guide-category, main:target { scroll-margin-top:160px; }
   .guide-card-grid { grid-template-columns:1fr; }
   .guide-library-hero { padding:40px 18px; }
   .guide-library-hero .container { padding:0; }

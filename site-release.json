@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "canonical_origin": "https://dingdingmiao-seafood.waruna1009.chatgpt.site",
-  "content_sha256": "8ad9ea95c7cfb64861256726e3963cee082814ae37979c03bc693885dd0a1389",
+  "content_sha256": "c034ec5a89adc8c67e46eb98e72293fe7c03b741b75b2e00f18e274dfbf0e4e0",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "CNAME": "5a46ab800c257ed5c1f43a73460c8c4e613412c9a317ee2061777de4dd12a881",
     "about.html": "d3533a143720486c7000659cf5eaec4556e56cb81347c30027c7db6b7ba58896",
-    "assets/css/style.css": "7336357742b80dbe0a0cbe7a7e7c9393677d8b84aee0c00ab285aa7c4318650e",
+    "assets/css/style.css": "c9c4c7400bb06b19a10d7cf52993928cb43573eae0ac64746752aa4b5bc9a714",
     "assets/downloads/seafood-rfq-template.txt": "1177ca5a3db59bcc96195ae3fab7ef085aa5b9b886a39837416c23f3bd45393c",
     "assets/downloads/seafood-supplier-response-comparison.csv": "d7cf08355ed43ca52427161ab250deb6693873f4478422e3bed225e1fcb2b695",
     "assets/images/about_island.jpg": "d6e0817d399e7b7f1dae7623d530ba3e3146118385ea370115c804f6b842cd9f",
@@ -42,11 +42,12 @@
     "blog/2026-07-13-frozen-sardine-china-buyer-guide.html": "848dd5dcbf3677a0861b579ad6326b7f218d65f92b9f21e7edd4a0995d4dc99c",
     "blog/frozen-seafood-glaze-net-weight-quote-comparison.html": "4193658ab751c9aa4d34fad93b13a42f05c78c800f9d46969eb38e982c0b7c89",
     "blog/frozen-shrimp-count-size-packing-guide.html": "5d3756f9b5d8ecae02e93eacc0940ac5dc057a254389c1eee25964c2eeadb979",
-    "blog/index.html": "bf4b274e112be7d6b867450c1dcd96adc4376aa0d0797599804539378166c919",
+    "blog/index.html": "b8493499aa3f3ab16765cf47ca992cdd716101d8333d2f4b8b92d9f924221847",
     "blog/mackerel-spec-guide.html": "7b6119543330b491ce387fa683d3cb287431569a23fe11c70a29b5136b575aac",
-    "blog/mixed-seafood-orders-moq-packing-shipment.html": "9b25609125b00f7c39d3a4115e65d33c4b8e58cafa0ce0f392c5c85adeb2b4b8",
+    "blog/mixed-seafood-orders-moq-packing-shipment.html": "97e1666d4c34e63fcfeec4af5b1e8584d5c9e85492c74fbdd06b1efd3c91a03b",
     "blog/out-of-catalogue-seafood-sourcing.html": "e767c620a643153db5a2165d6ea998f5f67c112b1e120f6d96918456adbb1df5",
     "blog/seafood-rfq-template-importers.html": "c575d3f5bd154e8e608528acaa230a32df1fadc835cf85f7e772407b245894fb",
+    "blog/seafood-shipment-document-handoff.html": "1649683d653058cd7b5e755cdc863833594ff22453c96f93e932d2261088f233",
     "contact.html": "54d4ff40375ebd6c7f8fcf505e69d8d71f22b9364568370eb295ade4cc850aaa",
     "frozen-mackerel-supplier-china.html": "ab11379b4ad4050baa41cb2853072efb6d72ecb5b77a1b4be1623f9c86e39385",
     "frozen-salmon-supplier-china.html": "0996e0039cf51c508d23f880fcbd226b8233893b2de62c6338ef6cbe38ad23cd",
@@ -54,13 +55,13 @@
     "frozen-squid-supplier-china.html": "3d3da59f54309074fa24fa18283fc0f989895d929d9144d2f2aa7d1361a56273",
     "google9c62bfeefd95216e.html": "0e372155c415260d43e26c4ac556c0df60d90c587e078eb3d6d19dcf5caa02f9",
     "humans.txt": "22a550388a5eced0affa84527af7e524ca044b1853ec433a96a0e47d1ef8d0e2",
-    "index.html": "1abdfaf6cf99027e2bfc7cadcd6833826ddee10d7b35bc8f7d80c0a1a42d928c",
+    "index.html": "9c86ae17586e4c98f2a6b7640c6128fc5dc9ee264d917e8cf5db9713b62299dd",
     "japanese-sea-scallop-meat.html": "2ca4fa1ee6329bab1ea36c5c91efaa2f2b7c51254dccdeb1655a28df4069b277",
-    "llms.txt": "d086cfecd07ea15453d5623628edbaf29938231a5820133bd0d7649e62a2d692",
+    "llms.txt": "b77128eb3bf5cfdb8543e2a72da43369fd6834439690d6eb4f66744d43566a9b",
     "products.html": "a289b57d140e944a31c8bf54cb57d8280d3dddc6da1926c45671cbca53f19a8c",
     "robots.txt": "87d89eb79eff8bf48a7046fb5667407a1638f2ef529d39064400b783847a230a",
     "seafood-buying-faq.html": "a5985b7ea1ee31daa74ee4d5d36e87794a0b530ed8cbab6c3d6da942335d099d",
     "seafood-sourcing-agent-china.html": "b8b94517c5e6ea75a9556e8089b0ed2819d68ba6406818c60430581499ab75be",
-    "sitemap.xml": "c41395d092c332acc9eb9f530ce939f34307961b66c0174ec4ac86237bb2f032"
+    "sitemap.xml": "80fc496ddeec95d1ecf956d45b772a8fa2242e5253ec46ceda72cf596c9be5ae"
   }
 }

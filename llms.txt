@@ -39,3 +39,4 @@ This directory is supplementary; the linked visible pages are the primary conten
 - [Mixed Seafood Orders: Check MOQ, Packing and Shipment Readiness | Dingdingmiao Seafood](https://dingdingmiao-seafood.waruna1009.chatgpt.site/blog/mixed-seafood-orders-moq-packing-shipment)
 - [Out-of-Catalogue Seafood Sourcing: From an Incomplete Request to a Comparable Offer | Dingdingmiao Seafood](https://dingdingmiao-seafood.waruna1009.chatgpt.site/blog/out-of-catalogue-seafood-sourcing)
 - [Seafood RFQ Template: Turn a Buying Requirement into Comparable Offers | Dingdingmiao Seafood](https://dingdingmiao-seafood.waruna1009.chatgpt.site/blog/seafood-rfq-template-importers)
+- [Seafood Shipment Document Handoff: Match the Lot, Owner and Version | Dingdingmiao Seafood](https://dingdingmiao-seafood.waruna1009.chatgpt.site/blog/seafood-shipment-document-handoff)
