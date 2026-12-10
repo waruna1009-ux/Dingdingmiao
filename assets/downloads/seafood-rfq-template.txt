@@ -1,9 +1,10 @@
 Dingdingmiao Seafood — buyer RFQ worksheet
-Version: 2026-11-08
+Version: 2026-12-10
 Blank template; not an offer, order or stock confirmation.
 Write TO BE CONFIRMED for unknown details.
 
 Company and contact:
+Buying stage and next decision:
 Destination country and port or delivery place:
 Product name and scientific name, if known:
 Intended use and sales channel:
@@ -12,7 +13,8 @@ Size or count, unit and acceptable tolerance:
 Required net seafood weight, excluding glaze:
 Glaze specification and how it is calculated:
 Inner packs, carton configuration and label needs:
-Target order quantity and quantity unit:
+Current quantity to review and quantity unit:
+Optional later forecast, period and conditions:
 Requested shipment window:
 Requested delivery term, named place and version:
 Documents or customer requirements to check:

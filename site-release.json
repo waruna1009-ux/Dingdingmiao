@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "canonical_origin": "https://dingdingmiao-seafood.waruna1009.chatgpt.site",
-  "content_sha256": "c034ec5a89adc8c67e46eb98e72293fe7c03b741b75b2e00f18e274dfbf0e4e0",
+  "content_sha256": "7042c65951c95de871d000bee8f474a669509f2946fe0ec3e52f992d68019f59",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "CNAME": "5a46ab800c257ed5c1f43a73460c8c4e613412c9a317ee2061777de4dd12a881",
     "about.html": "d3533a143720486c7000659cf5eaec4556e56cb81347c30027c7db6b7ba58896",
     "assets/css/style.css": "c9c4c7400bb06b19a10d7cf52993928cb43573eae0ac64746752aa4b5bc9a714",
-    "assets/downloads/seafood-rfq-template.txt": "1177ca5a3db59bcc96195ae3fab7ef085aa5b9b886a39837416c23f3bd45393c",
-    "assets/downloads/seafood-supplier-response-comparison.csv": "d7cf08355ed43ca52427161ab250deb6693873f4478422e3bed225e1fcb2b695",
+    "assets/downloads/seafood-rfq-template.txt": "e5f89b71783fddf6ce428f89cf54f4f898a4b5a0fabea0f17770926c4c4d13d0",
+    "assets/downloads/seafood-supplier-response-comparison.csv": "2170f204a4805b0b8088813d1b8aacaf89d8e87d1331d3f45e8f8ef07851904e",
     "assets/images/about_island.jpg": "d6e0817d399e7b7f1dae7623d530ba3e3146118385ea370115c804f6b842cd9f",
     "assets/images/basa.jpg": "1a0e78e2b1f3b7ca5d914df95e21eef0140ec55b3849d6251b1ab4154c3d0235",
     "assets/images/cod.jpg": "0ac0eed3393e297351155c091917e2c95a5324142b772a19041eee7ceb7a7572",
@@ -42,11 +42,11 @@
     "blog/2026-07-13-frozen-sardine-china-buyer-guide.html": "848dd5dcbf3677a0861b579ad6326b7f218d65f92b9f21e7edd4a0995d4dc99c",
     "blog/frozen-seafood-glaze-net-weight-quote-comparison.html": "4193658ab751c9aa4d34fad93b13a42f05c78c800f9d46969eb38e982c0b7c89",
     "blog/frozen-shrimp-count-size-packing-guide.html": "5d3756f9b5d8ecae02e93eacc0940ac5dc057a254389c1eee25964c2eeadb979",
-    "blog/index.html": "b8493499aa3f3ab16765cf47ca992cdd716101d8333d2f4b8b92d9f924221847",
+    "blog/index.html": "2013e12aea567f60690c3be6b1bd3c7cd4d350f44e4d26b9947c31f5a4b7c264",
     "blog/mackerel-spec-guide.html": "7b6119543330b491ce387fa683d3cb287431569a23fe11c70a29b5136b575aac",
     "blog/mixed-seafood-orders-moq-packing-shipment.html": "97e1666d4c34e63fcfeec4af5b1e8584d5c9e85492c74fbdd06b1efd3c91a03b",
     "blog/out-of-catalogue-seafood-sourcing.html": "e767c620a643153db5a2165d6ea998f5f67c112b1e120f6d96918456adbb1df5",
-    "blog/seafood-rfq-template-importers.html": "c575d3f5bd154e8e608528acaa230a32df1fadc835cf85f7e772407b245894fb",
+    "blog/seafood-rfq-template-importers.html": "df8cbd2e60aef59b1b04c3d71434fda34174c21a705f74d5bb8d310c05ee87df",
     "blog/seafood-shipment-document-handoff.html": "1649683d653058cd7b5e755cdc863833594ff22453c96f93e932d2261088f233",
     "contact.html": "54d4ff40375ebd6c7f8fcf505e69d8d71f22b9364568370eb295ade4cc850aaa",
     "frozen-mackerel-supplier-china.html": "ab11379b4ad4050baa41cb2853072efb6d72ecb5b77a1b4be1623f9c86e39385",
@@ -55,13 +55,13 @@
     "frozen-squid-supplier-china.html": "3d3da59f54309074fa24fa18283fc0f989895d929d9144d2f2aa7d1361a56273",
     "google9c62bfeefd95216e.html": "0e372155c415260d43e26c4ac556c0df60d90c587e078eb3d6d19dcf5caa02f9",
     "humans.txt": "22a550388a5eced0affa84527af7e524ca044b1853ec433a96a0e47d1ef8d0e2",
-    "index.html": "9c86ae17586e4c98f2a6b7640c6128fc5dc9ee264d917e8cf5db9713b62299dd",
+    "index.html": "f3e4fb60f405a2a279e6827d0128a395b870362c16660c551306d6e0eea255ed",
     "japanese-sea-scallop-meat.html": "2ca4fa1ee6329bab1ea36c5c91efaa2f2b7c51254dccdeb1655a28df4069b277",
     "llms.txt": "b77128eb3bf5cfdb8543e2a72da43369fd6834439690d6eb4f66744d43566a9b",
     "products.html": "a289b57d140e944a31c8bf54cb57d8280d3dddc6da1926c45671cbca53f19a8c",
     "robots.txt": "87d89eb79eff8bf48a7046fb5667407a1638f2ef529d39064400b783847a230a",
     "seafood-buying-faq.html": "a5985b7ea1ee31daa74ee4d5d36e87794a0b530ed8cbab6c3d6da942335d099d",
     "seafood-sourcing-agent-china.html": "b8b94517c5e6ea75a9556e8089b0ed2819d68ba6406818c60430581499ab75be",
-    "sitemap.xml": "80fc496ddeec95d1ecf956d45b772a8fa2242e5253ec46ceda72cf596c9be5ae"
+    "sitemap.xml": "038edffc98959634f9196a0c6e286b49cbb620cf26ce17adf398547995006f2d"
   }
 }
